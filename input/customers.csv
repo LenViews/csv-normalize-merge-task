@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,phone
+1,John,Doe,john@example.com,555-0101
+2,Jane,Smith,jane@example.com,555-0102
+3,Bob,Johnson,bob@example.com,555-0103
+4,Alice,Williams,alice@example.com,555-0104
+5,Charlie,Brown,charlie@example.com,555-0105

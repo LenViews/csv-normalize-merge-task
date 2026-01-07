@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,amount,status
+101,1,2023-01-15,150.75,Shipped
+102,2,2023-01-16,89.99,Processing
+103,1,2023-01-17,45.50,Delivered
+104,3,2023-01-18,200.00,Cancelled
+105,4,2023-01-19,75.25,Shipped
+106,5,2023-01-20,120.00,Processing
+107,1,2023-01-21,150.75,Shipped

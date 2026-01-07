@@ -1,0 +1,43 @@
+version = "1.0"
+
+[metadata]
+author_name = "Lens View"
+author_email = "lenoxviews@gmail.com"
+difficulty = "hard"
+category = "Data Validation & Quality Assurance"
+tags = ["python", "csv", "data-cleaning", "merge", "deduplication", "cli", "normalization", "composite-keys"]
+expert_time_estimate_min = 240
+junior_time_estimate_min = 480
+
+[verifier]
+timeout_sec = 600.0
+parser_name = "pytest"
+max_test_timeout_sec = 120.0
+
+[agent]
+timeout_sec = 900.0
+max_agent_timeout_sec = 600.0
+run_tests_in_same_shell = false
+disable_asciinema = false
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 4
+memory_mb = 4096
+storage_mb = 20480
+
+[files]
+instruction = "instruction.md"
+solution = "solution/solve.sh"
+tests = "tests/test_outputs.py"
+
+[dependencies]
+python_version = "3.9"
+packages = [
+    "pandas>=1.5.0",
+    "numpy>=1.21.0",
+    "chardet>=5.0.0",
+    "python-levenshtein>=0.20.0",
+    "pytest>=7.0.0",
+    "tqdm>=4.65.0"
+]
