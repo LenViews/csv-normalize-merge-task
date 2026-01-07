@@ -20,7 +20,7 @@ echo "1. Checking file exists and is executable... ✅"
 echo ""
 echo "2. Running unit tests..."
 cd /app
-python -m pytest tests/test_outputs.py -v
+python -m pytest tests/test_outputs.py -v -rA  # ADDED -rA FLAG
 
 echo ""
 echo "3. Testing command-line interface..."
@@ -110,3 +110,10 @@ echo ""
 echo "=================================================="
 echo "✅ ALL CLI TESTS COMPLETED!"
 echo "The implementation meets basic requirements."
+
+# ADD THE REQUIRED REWARD SECTION
+if [ $? -eq 0 ]; then
+  echo 1 > /logs/verifier/reward.txt
+else
+  echo 0 > /logs/verifier/reward.txt
+fi

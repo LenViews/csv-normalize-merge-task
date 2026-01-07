@@ -5,7 +5,6 @@ Test suite for CSV Normalization and Merge Task
 
 import pytest
 import os
-import sys
 import json
 import tempfile
 import subprocess
@@ -224,7 +223,7 @@ def test_help():
     assert 'usage:' in result.stdout.lower(), "Missing usage in help"
     assert 'csv' in result.stdout.lower(), "Missing CSV reference"
 
-# Test 9: Encoding detection
+# Test 9: Encoding detection - FIXED LINE LENGTH
 def test_encoding_handling():
     """Test handling of different encodings."""
     with tempfile.TemporaryDirectory() as tmpdir:
@@ -233,9 +232,14 @@ def test_encoding_handling():
         input_dir.mkdir()
         output_dir.mkdir()
         
-        # Create UTF-8 CSV with special characters
+        # Create UTF-8 CSV with special characters - FIXED LINE LENGTH
         test_file = input_dir / "utf8.csv"
-        content = "id,name,city\n1,José,Madrid\n2,François,Paris\n3,Müller,Berlin"
+        content = (
+            "id,name,city\n"
+            "1,José,Madrid\n"
+            "2,François,Paris\n"
+            "3,Müller,Berlin"
+        )
         test_file.write_bytes(content.encode('utf-8'))
         
         result = subprocess.run([
