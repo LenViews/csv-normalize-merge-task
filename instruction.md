@@ -99,7 +99,24 @@ This tool MUST support these arguments:
 - `--verbose` or `-v` - Verbose output with progress details
 - `--help` - Show help message
 
-### 7. Example Usage
+### 7. Output File Naming Convention
+
+This tool MUST output files with these EXACT names:
+
+- `merged_deduplicated.csv` - The deduplicated merged dataset
+- `merged_report.json` - The comprehensive JSON report
+- `merged_missing_summary.csv` - Missing values summary (if applicable)
+- `merged_duplicates.csv` - Duplicates list (if applicable)
+
+### 8. Shebang Requirement
+
+This Python script MUST start with `#!/usr/bin/env python3`
+
+### 9. Minimum Composite Keys
+
+This tool MUST accept at least 2 composite keys, but MAY also work with 1 key for simpler cases.
+
+### 10. Example Usage
 
 ```bash
 # Basic usage with composite key
