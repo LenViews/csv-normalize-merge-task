@@ -299,8 +299,8 @@ def main():
         print(f"Error: Input directory '{args.input_dir}' does not exist", file=sys.stderr)
         sys.exit(1)
     
-    if len(args.keys) < 2:
-        print("Error: At least 2 composite keys required", file=sys.stderr)
+    if len(args.keys) < 1:
+        print("Error: At least 1 keys required", file=sys.stderr)
         sys.exit(1)
     
     # Create output directory
